@@ -27,7 +27,7 @@ export default function Conteudos() {
             </Link>
           </div>
 
-          <ul className="m-0 mt-10 grid list-none gap-5 p-0 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="m-0 mt-[clamp(18px,3.4svh,40px)] grid list-none gap-5 p-0 sm:grid-cols-2 lg:grid-cols-4">
             {artigos.slice(0, 4).map((a, i) => (
               <li key={a.slug} data-reveal={i * 0.1}>
                 <CartaoArtigo artigo={a} />
@@ -39,7 +39,7 @@ export default function Conteudos() {
             href={clinic.instagram}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 flex flex-wrap items-center justify-between gap-4 rounded-full border border-linha bg-papel px-7 py-4 text-tinteiro transition-colors hover:border-anil max-sm:rounded-3xl"
+            className="mt-[clamp(12px,2.2svh,24px)] flex flex-wrap items-center justify-between gap-4 rounded-full border border-linha bg-papel px-7 py-4 text-tinteiro transition-colors hover:border-anil max-sm:rounded-3xl"
             data-reveal=""
           >
             <span className="flex items-center gap-4">

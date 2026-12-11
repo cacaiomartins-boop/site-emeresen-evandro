@@ -76,7 +76,7 @@ export default function Temas() {
             <li key={c.para} className="w-[min(78vw,320px)] flex-none snap-start">
               <Link
                 to={c.para}
-                className={`arco group flex h-[470px] flex-col items-center border border-linha px-7 pt-14 pb-7 text-center transition-[translate,box-shadow] duration-500 hover:-translate-y-1 hover:shadow-[0_28px_40px_-30px_rgba(31,44,77,.5)] lg:h-[clamp(320px,calc(100svh-370px),450px)] ${cores[i % cores.length]}`}
+                className={`arco group flex h-[470px] flex-col items-center border border-linha px-7 pt-14 pb-7 text-center transition-[translate,box-shadow] duration-500 hover:-translate-y-1 hover:shadow-[0_28px_40px_-30px_rgba(31,44,77,.5)] lg:h-[clamp(280px,calc(100svh-392px),450px)] ${cores[i % cores.length]}`}
               >
                 <Desenho nome={c.desenho} className={`h-[38%] w-full flex-none ${cores[i % cores.length].includes("bg-tinteiro") ? "text-bruma" : "text-anil"}`} />
                 <h3 className="mt-5 mb-2 text-[27px] leading-[1.1]">{c.nome}</h3>

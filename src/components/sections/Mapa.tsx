@@ -30,7 +30,7 @@ export default function Mapa() {
           </button>
         ))}
       </div>
-      <div className="relative min-h-[260px] flex-1 overflow-hidden rounded-[24px] bg-noite lg:min-h-[320px]">
+      <div className="relative min-h-[260px] flex-1 overflow-hidden rounded-[24px] bg-noite lg:min-h-[clamp(200px,34svh,320px)]">
         <iframe
           key={e.id}
           title={`${contato.mapa.titulo}: ${e.linha}`}

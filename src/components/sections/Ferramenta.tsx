@@ -45,12 +45,12 @@ export default function Ferramenta({ pagina = false }: { pagina?: boolean }) {
               <em>{ferramenta.titulo[1]}</em>
             </h2>
             <p className="mt-0 mb-5 max-w-[30rem] text-tinta/85" data-reveal="">{ferramenta.intro}</p>
-            <Desenho nome="porta" className="hidden h-[150px] w-[160px] text-anil lg:block" />
+            <Desenho nome="porta" className="hidden h-[clamp(90px,16svh,150px)] w-[clamp(96px,17svh,160px)] text-anil lg:block" />
           </div>
 
-          <div className="rounded-[32px] bg-creme p-6 shadow-[0_30px_60px_-40px_rgba(31,44,77,.5)] sm:p-8" data-reveal="0.1">
+          <div className="rounded-[32px] bg-creme p-6 shadow-[0_30px_60px_-40px_rgba(31,44,77,.5)] sm:p-[clamp(18px,3svh,32px)]" data-reveal="0.1">
             {ferramenta.grupos.map((g) => (
-              <fieldset key={g.id} className="m-0 mb-5 border-0 p-0">
+              <fieldset key={g.id} className="m-0 mb-[clamp(10px,1.8svh,20px)] border-0 p-0">
                 <legend className="mb-2.5 font-serif text-[21px] text-tinteiro italic">{g.pergunta}</legend>
                 <div className="flex flex-wrap gap-2">
                   {g.opcoes.map((o) => {
