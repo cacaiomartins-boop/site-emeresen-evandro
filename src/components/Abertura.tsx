@@ -34,10 +34,10 @@ export default function Abertura() {
 
       linha.current = gsap
         .timeline({ onComplete: terminar })
-        .from(q(".fig"), { autoAlpha: 0, y: 24, duration: 0.7 }, 0.05)
+        .fromTo(q(".fig"), { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.7 }, 0.05)
         .to(estado, { p: 1, duration: 2.5, ease: "breath", onUpdate: () => fig.current?.set(estado.p) }, 0.45)
-        .from(q(".nome"), { yPercent: 115, duration: 1 }, 1.7)
-        .from(q(".sub"), { autoAlpha: 0, letterSpacing: "0.7em", duration: 1 }, 2)
+        .fromTo(q(".nome"), { autoAlpha: 0, yPercent: 115 }, { autoAlpha: 1, yPercent: 0, duration: 1 }, 1.7)
+        .fromTo(q(".sub"), { autoAlpha: 0, letterSpacing: "0.7em" }, { autoAlpha: 1, letterSpacing: "0.34em", duration: 1 }, 2)
         .fromTo(q(".barra"), { scaleX: 0 }, { scaleX: 1, duration: 3.1, ease: "power1.inOut" }, 0)
         .add(() => window.dispatchEvent(new Event("site:intro-fim")), 3.3)
         .to(raiz.current, { clipPath: "inset(0% 0% 100% 0%)", duration: 0.95, ease: "power4.inOut" }, 3.25);

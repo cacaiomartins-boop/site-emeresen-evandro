@@ -158,6 +158,8 @@
   /* abertura */
   .abertura { display: none; }
   html.intro .abertura { display: flex; }
+  /* começam escondidos: sem isso o nome aparece parado antes de a animação começar */
+  html.intro .abertura .fig, html.intro .abertura .nome, html.intro .abertura .sub { opacity: 0; }
   html.intro body { overflow: hidden; }
 
   /* título dividido em linhas pela animação: não corta acentos nem pernas das letras */
