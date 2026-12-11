@@ -73,7 +73,7 @@ export default function Espelho() {
         </div>
         <div>
           <Pedras apiRef={fig} className="mx-auto block max-h-[min(58svh,520px)] w-full max-w-[560px] overflow-visible" />
-          <p className="m-0 mt-2 text-center font-serif text-[18px] text-suave italic">pedra por pedra, o caminho se abre</p>
+          <p className="m-0 mt-2 text-center font-serif text-[18px] text-suave italic">cada palavra, uma pedra; juntas, um caminho</p>
         </div>
       </div>
     </section>

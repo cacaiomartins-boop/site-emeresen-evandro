@@ -21,7 +21,7 @@ export default function Hero() {
         .timeline({ paused: true })
         .from(q(".h-chapeu"), { autoAlpha: 0, y: 16, duration: 0.8 }, 0.05)
         .from(q(".h-linha"), { yPercent: 115, duration: 1.25, stagger: 0.14 }, 0.1)
-        .from(q(".h-foto"), { clipPath: "inset(100% 0% 0% 0% round 999px 999px 24px 24px)", duration: 1.5, ease: "power4.inOut" }, 0)
+        .from(q(".h-foto"), { clipPath: "inset(100% 0% 0% 0% round 28px)", duration: 1.5, ease: "power4.inOut" }, 0)
         .from(q(".h-foto img"), { scale: 1.22, duration: 2.1 }, 0.1)
         .from(q(".h-item"), { autoAlpha: 0, y: 22, stagger: 0.1 }, 0.5)
         .from(q(".h-sublinha path"), { drawSVG: "0%", duration: 1.2, ease: "breath" }, 1.05)
@@ -99,11 +99,11 @@ export default function Hero() {
         <div className="relative mx-auto aspect-[7/10] h-[min(70svh,600px)] max-w-[78vw] lg:h-[min(calc(100svh-150px),660px,52vw)]">
           <div className="h-camada absolute inset-0">
             <svg className="h-arco pointer-events-none absolute -inset-[6%] h-[112%] w-[112%] text-nevoa" viewBox="0 0 400 580" preserveAspectRatio="none" aria-hidden="true">
-              <path className="traco" d="M14 566 V 200 C 14 96, 96 14, 200 14 C 304 14, 386 96, 386 200 V 566" />
+              <path className="traco" d="M44 14 H 356 Q 386 14 386 44 V 536 Q 386 566 356 566 H 44 Q 14 566 14 536 V 44 Q 14 14 44 14 Z" />
             </svg>
             <Roseira desenhar={false} a={[150, 296]} c={[210, 150]} b={[70, 40]} folhas={7} rosas={2} botoes={1} tam={22} className="h-ramo balanca pointer-events-none absolute -bottom-[3%] -left-[30%] z-10 w-[38%] -scale-x-100 text-anil" />
             <Roseira desenhar={false} a={[40, 300]} c={[10, 190]} b={[120, 40]} folhas={6} rosas={1} botoes={2} tam={22} className="h-ramo pointer-events-none absolute -top-[5%] -right-[24%] w-[40%] text-nevoa" />
-            <div className="h-foto arco absolute inset-0 overflow-hidden bg-areia shadow-[0_40px_70px_-40px_rgba(31,44,77,.55)]">
+            <div className="h-foto janela absolute inset-0 overflow-hidden bg-areia shadow-[0_40px_70px_-40px_rgba(31,44,77,.55)]">
               <img
                 src={clinic.foto}
                 width={clinic.fotoLargura}

@@ -76,8 +76,15 @@ export default function Temas() {
             <li key={c.para} className="w-[min(78vw,320px)] flex-none snap-start">
               <Link
                 to={c.para}
-                className={`arco group flex h-[470px] flex-col items-center border border-linha px-7 pt-14 pb-7 text-center transition-[translate,box-shadow] duration-500 hover:-translate-y-1 hover:shadow-[0_28px_40px_-30px_rgba(31,44,77,.5)] lg:h-[clamp(280px,calc(100svh-392px),450px)] ${cores[i % cores.length]}`}
+                className={`janela group relative isolate flex h-[470px] flex-col items-center overflow-hidden border border-linha px-7 pt-14 pb-7 text-center transition-[translate,box-shadow] duration-500 hover:-translate-y-1 hover:shadow-[0_28px_40px_-30px_rgba(31,44,77,.5)] lg:h-[clamp(280px,calc(100svh-392px),450px)] ${cores[i % cores.length]}`}
               >
+                <span className="pointer-events-none absolute inset-x-[13%] top-[14px] bottom-[50%] -z-10 opacity-[0.13]" aria-hidden="true">
+                  <svg viewBox="0 0 100 100" preserveAspectRatio="none" className="h-full w-full overflow-visible" fill="none" stroke="currentColor" strokeWidth="1.5" vectorEffect="non-scaling-stroke">
+                    <rect x="0" y="0" width="100" height="100" rx="6" vectorEffect="non-scaling-stroke" />
+                    <path d="M50 0 V 100 M0 46 H 100" vectorEffect="non-scaling-stroke" />
+                    <path d="M-6 100 H 106" vectorEffect="non-scaling-stroke" strokeWidth="3" />
+                  </svg>
+                </span>
                 <Desenho nome={c.desenho} className={`h-[38%] w-full flex-none ${cores[i % cores.length].includes("bg-tinteiro") ? "text-bruma" : "text-anil"}`} />
                 <h3 className="mt-5 mb-2 text-[27px] leading-[1.1]">{c.nome}</h3>
                 <p className={`m-0 text-[14.5px] leading-snug ${cores[i % cores.length].includes("bg-tinteiro") ? "text-creme/85" : "text-suave"}`}>{c.chamada}</p>

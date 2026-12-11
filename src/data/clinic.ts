@@ -17,8 +17,8 @@ export const clinic = {
   verificarCrp: "https://cadastro.cfp.org.br/",
   siteUrl: "", // domínio final, ex.: "https://www.emersenevandro.com.br" (liga canonical e sitemap)
   foto: "/img/emersen.webp",
-  fotoLargura: 720,
-  fotoAltura: 1080,
+  fotoLargura: 639,
+  fotoAltura: 962,
 };
 
 // Presencial. O endereço da Barra é a casa dele: confirmar se pode ficar público.
@@ -57,10 +57,10 @@ export const menu = [
 
 export const hero = {
   chapeu: "Psicólogo e psicanalista · Rio de Janeiro e online",
-  titulo1: "Escutar o que pesa,",
+  titulo1: "Dar palavra ao que pesa,",
   titulo2: "para poder recomeçar.",
   texto:
-    "Psicanálise clínica, presencial no Rio de Janeiro e por vídeo, para quem quer entender o que se repete na vida, nas relações e no trabalho. Uma escuta atenta e acolhedora, no seu ritmo.",
+    "Psicanálise clínica, presencial no Rio de Janeiro e por vídeo, para quem quer escutar o que se repete na vida, nas relações e no trabalho. Uma escuta atenta, no tempo de cada pessoa.",
   botaoFerramenta: "Montar minha primeira mensagem",
   botaoWhats: "Conversar pelo WhatsApp",
   selo: "PSICANÁLISE • RIO DE JANEIRO E ONLINE •",
@@ -75,8 +75,8 @@ export const sobre = {
   chapeu: "Quem vai te escutar",
   titulo: ["Prazer, eu sou o ", "Emersen."],
   paragrafos: [
-    "Sou psicólogo e psicanalista, com mais de seis anos de atuação na clínica psicanalítica. Meu trabalho parte de uma escuta apurada e acolhedora: um lugar onde você pode falar do que pesa sem pressa e sem precisar chegar com tudo organizado.",
-    "Por meio de intervenções que ajudam você a se ouvir, buscamos redirecionar ações e encontrar mais equilíbrio, sem receita pronta e no tempo de cada pessoa.",
+    "Sou psicólogo e psicanalista, com mais de seis anos de atuação na clínica psicanalítica. Meu trabalho parte da escuta: um lugar onde você pode falar livremente, sem pressa e sem precisar chegar com tudo organizado, e onde as suas palavras ganham espaço.",
+    "Pela fala livre e por intervenções que ajudam você a se escutar, o que se repete na sua história vai ganhando sentido, e cada palavra pode abrir outros caminhos. Sem receita pronta e no tempo de cada pessoa.",
   ],
   dados: [
     { rotulo: "Registro", valor: "CRP 05/75917", href: "https://cadastro.cfp.org.br/" },
@@ -85,7 +85,7 @@ export const sobre = {
     { rotulo: "Atendimento", valor: "Online e presencial, sessões de 45 a 50 minutos" },
     { rotulo: "Currículo", valor: "Currículo Lattes", href: "http://lattes.cnpq.br/8463282505027039" },
   ],
-  pilares: ["Escutar com atenção.", "Elaborar com calma.", "Seguir com mais autonomia."],
+  pilares: ["Escutar o que se diz.", "Elaborar no seu tempo.", "Escolher com mais autonomia."],
 };
 
 export const livro = {
@@ -121,7 +121,7 @@ export const ferramenta = {
       id: "temas",
       pergunta: "O que tem pesado?",
       multi: true,
-      opcoes: ["Relacionamentos e amor", "Família", "Trabalho e carreira", "Ansiedade e sono", "Desânimo ou humor", "Perda ou luto", "Ainda não sei dizer"],
+      opcoes: ["Relacionamentos e amor", "Família", "Trabalho e carreira", "Ansiedade e mente acelerada", "Desânimo ou humor", "Perda ou luto", "Ainda não sei dizer"],
     },
     { id: "formato", pergunta: "Como prefere ser atendido?", multi: false, opcoes: ["Online", "Presencial no Rio", "Ainda não sei"] },
     { id: "periodo", pergunta: "Melhor período?", multi: false, opcoes: ["Manhã", "Tarde", "Noite"] },
@@ -136,7 +136,7 @@ export const espelho = {
   frases: [
     "“Repito os mesmos conflitos, só mudam as pessoas.”",
     "“Mudei de fase na carreira e já não sei quem sou agora.”",
-    "“A cabeça não desliga e o sono não vem.”",
+    "“A cabeça não desliga, estou sempre em alerta.”",
     "“Perdi alguém e a vida seguiu sem mim.”",
     "“Amo, mas não consigo ficar em paz nessa relação.”",
     "“Há coisas que nunca disse em voz alta.”",
@@ -149,7 +149,7 @@ export const manifesto = {
   autor: "Cora Coralina",
 };
 
-export type DesenhoNome = "rosa" | "pedras" | "diva" | "porta" | "chave" | "ponte" | "lanterna" | "livro" | "espelho" | "passos";
+export type DesenhoNome = "rosa" | "pedras" | "diva" | "porta" | "chave" | "ponte" | "lanterna" | "livro" | "espelho" | "passos" | "janela" | "relogio";
 
 export const temas: {
   slug: string;
@@ -170,7 +170,7 @@ export const temas: {
     titulo: "Relacionamentos e amor: quando a história se repete",
     descricao: "Dificuldades no casal, na família e nos vínculos: como a psicanálise com o psicólogo Emersen Evandro, no Rio de Janeiro e online, escuta o que se repete.",
     intro:
-      "Quase tudo o que nos faz sofrer passa por alguém: o parceiro, a mãe, um filho, um amigo. Quando os mesmos conflitos voltam, mesmo com pessoas diferentes, vale perguntar o que nelas conversa com a nossa própria história.",
+      "Quase tudo o que nos faz sofrer passa por alguém: o parceiro, a mãe, um filho, um amigo. Quando os mesmos conflitos voltam, mesmo com pessoas diferentes, vale escutar a repetição: ela costuma dizer algo sobre a nossa própria história e sobre o que buscamos no outro.",
     pontos: [
       "Brigas e afastamentos que se repetem em relações diferentes.",
       "Dificuldade de dizer não, pedir ou se colocar.",
@@ -178,7 +178,7 @@ export const temas: {
       "Conflitos na família que pesam, mesmo à distância.",
     ],
     ajuda:
-      "Na análise, você fala livremente e vamos notando o que se repete e de onde vem. Não há conselho pronto sobre ficar ou terminar: o objetivo é que você reconheça o que move as suas escolhas e possa decidir com mais autonomia.",
+      "Na análise, você fala livremente e a repetição vai ganhando contornos: de onde vem e o que ela diz de você. Não há conselho pronto sobre ficar ou terminar; o trabalho é reconhecer o que move as suas escolhas, para decidir com mais autonomia.",
   },
   {
     slug: "trabalho-e-carreira",
@@ -188,7 +188,7 @@ export const temas: {
     titulo: "Trabalho e carreira: transições e o que vem depois",
     descricao: "Mudança de carreira, aposentadoria, cobrança e desgaste no trabalho: como a análise com o psicólogo Emersen Evandro pode ajudar a elaborar essas transições.",
     intro:
-      "O trabalho costuma dizer quem somos para os outros e para nós mesmos. Por isso as mudanças, como trocar de área, perder um cargo ou se aposentar, abalam mais do que uma rotina: mexem com identidade.",
+      "O trabalho costuma dizer quem somos para os outros e para nós mesmos. Por isso as mudanças, como trocar de área, perder um cargo ou se aposentar, abalam mais do que uma rotina: mexem com quem somos e com o lugar que ocupamos.",
     pontos: [
       "Dúvida sobre mudar de carreira ou recomeçar em outra área.",
       "Vazio ou perda de sentido na aposentadoria.",
@@ -196,25 +196,25 @@ export const temas: {
       "Cansaço constante e desânimo com o trabalho.",
     ],
     ajuda:
-      "Em análise, damos tempo para você escutar o que essa fase significa e o que deseja dela. A ideia não é decidir por você, e sim abrir espaço para escolhas mais suas.",
+      "Em análise, há tempo para escutar o que essa fase significa para você e o que se deseja dela. A ideia não é decidir por você, e sim abrir espaço para que as escolhas sejam mais suas.",
   },
   {
     slug: "ansiedade-e-sono",
-    nome: "Ansiedade e sono",
-    chamada: "Mente acelerada, noites difíceis e o corpo em alerta.",
-    desenho: "lanterna",
-    titulo: "Ansiedade e problemas de sono: quando a mente não desliga",
-    descricao: "Ansiedade, preocupação e dificuldade para dormir: o que a escuta psicanalítica pode oferecer. Psicólogo Emersen Evandro, Rio de Janeiro e online.",
+    nome: "Ansiedade e mente acelerada",
+    chamada: "A cabeça que não desliga, o corpo em alerta e o medo do que pode vir.",
+    desenho: "relogio",
+    titulo: "Ansiedade e mente acelerada: quando a cabeça não desliga",
+    descricao: "Ansiedade, preocupação e estado de alerta constante: o que a escuta psicanalítica pode oferecer. Psicólogo Emersen Evandro, Rio de Janeiro e online.",
     intro:
-      "Quando a noite chega e a cabeça acorda, a ansiedade costuma estar dizendo algo que o dia não deixou escutar. Ansiedade e sono se influenciam: preocupar-se piora o descanso, e dormir mal aumenta a tensão do dia seguinte.",
+      "A ansiedade costuma falar de algo que o dia não deixou escutar. Quando a cabeça não desliga e o corpo fica em estado de vigilância, vale perguntar o que está sendo esperado, temido ou adiado. Em muitas pessoas, isso também atrapalha o sono.",
     pontos: [
-      "Pensamentos acelerados ao deitar, com dificuldade para adormecer.",
-      "Acordar de madrugada com preocupações.",
+      "Pensamentos acelerados e sensação de estar sempre em alerta.",
+      "Preocupações que voltam, inclusive à noite ou de madrugada.",
       "Tensão no corpo, cansaço e irritação durante o dia.",
       "Medo constante de que algo dê errado.",
     ],
     ajuda:
-      "Na análise, escutamos o que a ansiedade vem comunicar e em que momentos ela cresce. Se a dificuldade de dormir é frequente, vale também uma avaliação médica para descartar outras causas.",
+      "Na análise, escutamos o que a ansiedade vem comunicar e em que momentos ela cresce. Se a dificuldade de dormir é frequente, vale também uma avaliação médica.",
   },
   {
     slug: "desanimo-e-humor",
@@ -242,7 +242,7 @@ export const temas: {
     titulo: "Perdas e luto: quando a vida segue e você ainda não",
     descricao: "Luto, despedidas e perdas: como a escuta psicanalítica acolhe quem perdeu alguém ou algo importante. Psicólogo Emersen Evandro, Rio e online.",
     intro:
-      "Perder alguém, um emprego, uma relação ou um projeto abre um espaço difícil de nomear. O luto não tem prazo nem jeito certo, e cada pessoa o atravessa à sua maneira.",
+      "Perder alguém, um emprego, uma relação ou um projeto abre um espaço difícil de nomear. Às vezes a vida segue e algo em nós fica parado no ponto da perda. O luto pede um trabalho de elaboração, que não tem prazo nem jeito certo.",
     pontos: [
       "Saudade que aperta em momentos inesperados.",
       "Sensação de que a vida seguiu e você ficou para trás.",
@@ -250,7 +250,7 @@ export const temas: {
       "Perdas que não foram reconhecidas pelos outros.",
     ],
     ajuda:
-      "Na análise, você pode falar da perda quantas vezes precisar, e aos poucos o que pesa vai encontrando lugar. Não há tempo certo para isso, e o meu papel é escutar sem apressar.",
+      "Na análise, você pode falar da perda quantas vezes precisar. Falar, repetir e elaborar vai dando, aos poucos, outro lugar ao que se perdeu, no tempo de cada um. O meu papel é escutar sem apressar.",
   },
 ];
 
@@ -260,13 +260,13 @@ export const abordagem = {
   chapeu: "Psicanálise",
   titulo: ["Falar para ", "poder se ouvir."],
   texto:
-    "Na psicanálise, você fala livremente do que lhe ocorre e eu escuto com atenção, apontando o que se repete e o que ainda não encontrou palavras. Não há receita nem conselho pronto: é um trabalho feito a dois, no seu ritmo, para reconhecer o que move as suas escolhas.",
+    "Na psicanálise, você fala livremente do que lhe ocorre, e eu escuto o que se repete e o que ainda não encontrou palavras. Cada pessoa traz as suas próprias palavras e os sentidos que dá a elas: não há receita nem conselho pronto, e sim um trabalho a dois, no seu ritmo, para reconhecer o que move o seu desejo e as suas escolhas.",
   chamadaGanhos: "O que a análise pode abrir",
   passos: [
-    { nome: "Equilíbrio nas decisões", texto: "Escolher com mais clareza sobre o que se quer.", desenho: "pedras" as DesenhoNome },
-    { nome: "Leveza no viver", texto: "Carregar menos o que não é só seu.", desenho: "rosa" as DesenhoNome },
+    { nome: "Equilíbrio nas decisões", texto: "Escolher com mais clareza o que se deseja.", desenho: "pedras" as DesenhoNome },
+    { nome: "Leveza no viver", texto: "Elaborar o que pesa e nem sempre é só seu.", desenho: "rosa" as DesenhoNome },
     { nome: "Autonomia nas relações", texto: "Dizer sim e não com mais liberdade.", desenho: "chave" as DesenhoNome },
-    { nome: "Visão de futuro", texto: "Ver caminhos que antes pareciam fechados.", desenho: "lanterna" as DesenhoNome },
+    { nome: "Visão de futuro", texto: "Ver caminhos que antes pareciam fechados.", desenho: "janela" as DesenhoNome },
   ],
   nota: "São horizontes possíveis, não promessas: cada processo é único e não há prazo nem resultado garantido.",
 };
@@ -277,7 +277,7 @@ export const etapas = {
   lista: [
     { nome: "Primeira conversa", texto: "Você conta o que trouxe você até aqui, sem precisar chegar com tudo claro." },
     { nome: "Combinados", texto: "Formato, dias, horários e frequência, definidos junto com você." },
-    { nome: "Processo de análise", texto: "Você fala livremente e vamos escutando o que se repete e o que pesa." },
+    { nome: "Processo de análise", texto: "Você fala livremente, e escutamos juntos o que se repete e o que ganha sentido." },
     { nome: "Mais autonomia", texto: "Escolhas mais suas, com o ritmo e o fim combinados entre nós." },
   ],
 };
@@ -295,7 +295,7 @@ export const online = {
 };
 
 export const faq = [
-  { p: "O que é a psicanálise e como ela difere de outras terapias?", r: "É um trabalho de escuta em que você fala livremente e vamos notando o que se repete na sua história. Não há exercícios nem receitas: o foco é compreender o que move as suas escolhas, no seu tempo." },
+  { p: "O que é a psicanálise e como ela difere de outras terapias?", r: "É um trabalho de escuta em que você fala livremente, e vamos notando o que se repete na sua história: palavras, escolhas, tropeços. Não há exercícios nem receitas; o foco é compreender o que move as suas escolhas, no seu tempo." },
   { p: "Como é a primeira sessão?", r: "É uma conversa para você contar o que o trouxe até aqui e conhecer como eu trabalho, sem pressão. Juntos avaliamos se a análise faz sentido para você naquele momento." },
   { p: "A terapia online funciona?", r: "Para muitas pessoas, sim. Os encontros acontecem por vídeo, com sigilo e continuidade, e a maior parte das pessoas que atendo é de fora. Na primeira conversa avaliamos se esse formato serve para o seu caso." },
   { p: "Com que frequência e por quanto tempo são as sessões?", r: "Cada sessão dura de 45 a 50 minutos. A frequência é combinada entre nós, de acordo com a sua necessidade e a sua rotina. Não há prazo definido: o fim também é combinado." },
@@ -326,7 +326,7 @@ export const paginaAbordagem = {
   descricao: "Como funciona a psicanálise clínica com o psicólogo e psicanalista Emersen Evandro de Oliveira, presencial no Rio de Janeiro e online.",
   intro: "A psicanálise é um processo de escuta e elaboração, não uma fórmula rápida. Meu papel é caminhar ao seu lado, no seu ritmo.",
   blocos: [
-    { titulo: "Como trabalho", texto: "Parto de uma escuta apurada e acolhedora. Você fala livremente do que lhe ocorre, e eu aponto o que se repete e o que ainda não encontrou palavras. Com intervenções que ajudam você a se ouvir, buscamos redirecionar ações e encontrar mais equilíbrio." },
+    { titulo: "Como trabalho", texto: "Parto da escuta. Você fala livremente do que lhe ocorre, a chamada associação livre, e eu escuto o que se repete e o que ainda não encontrou palavras. As intervenções ajudam você a se escutar e a reconhecer os sentidos que dá ao que vive, sem receita pronta." },
     { titulo: "Formato", texto: "As sessões duram de 45 a 50 minutos e acontecem online, por vídeo, ou presencialmente no Rio de Janeiro. Frequência e horários são definidos em conjunto, e não há promessa de resultado, nem prazo para terminar." },
   ],
 };

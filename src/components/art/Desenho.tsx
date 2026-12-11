@@ -64,11 +64,13 @@ const desenhos: Record<DesenhoNome, ReactNode> = {
   ),
   ponte: (
     <>
-      {T("M10 96 C 40 40 120 40 150 96")}
-      {T("M10 108 C 40 54 120 54 150 108", { opacity: 0.8 })}
-      {T("M34 76 V 112 M56 62 V 112 M80 58 V 112 M104 62 V 112 M126 76 V 112", { opacity: 0.55 })}
-      {T("M6 112 H 154")}
-      {T("M14 128 q 16 -10 32 0 t 32 0 t 32 0 t 32 0", { opacity: 0.6 })}
+      {T("M6 88 C 40 54 120 54 154 88")}
+      {T("M6 100 C 40 66 120 66 154 100", { opacity: 0.85 })}
+      {T("M6 88 V 100 M154 88 V 100")}
+      {T("M46 114 C 46 88 114 88 114 114")}
+      {T("M46 114 V 126 M114 114 V 126", { opacity: 0.6 })}
+      {T("M10 126 q 14 -8 28 0 t 28 0 t 28 0 t 28 0 t 28 0", { opacity: 0.6 })}
+      {T("M24 138 q 12 -6 24 0 t 24 0 t 24 0 t 24 0", { opacity: 0.35 })}
     </>
   ),
   lanterna: (
@@ -80,6 +82,28 @@ const desenhos: Record<DesenhoNome, ReactNode> = {
       {T("M80 112 C 70 100 76 90 80 80 C 84 90 90 100 80 112 Z")}
       {T("M80 14 V 6", { opacity: 0.6 })}
       {T("M34 78 L 22 74 M126 78 L 138 74 M32 96 L 20 100 M128 96 L 140 100", { opacity: 0.45 })}
+    </>
+  ),
+  janela: (
+    <>
+      <rect className="traco" x="38" y="20" width="84" height="114" rx="6" />
+      {T("M38 77 H 80", { opacity: 0.7 })}
+      {T("M80 20 L 108 12 V 120 L 80 134 Z")}
+      {T("M80 77 L 108 70", { opacity: 0.6 })}
+      {T("M118 52 L 142 44 M122 78 H 148 M118 104 L 142 112", { opacity: 0.4 })}
+      {T("M26 134 H 134 M32 142 H 128")}
+    </>
+  ),
+  relogio: (
+    <>
+      <circle className="traco" cx="80" cy="80" r="42" />
+      <circle className="traco" cx="80" cy="80" r="34" opacity="0.4" />
+      {T("M48 46 C 38 36 50 26 62 34")}
+      {T("M112 46 C 122 36 110 26 98 34")}
+      {T("M80 80 V 56 M80 80 L 96 90")}
+      {T("M80 42 V 48 M80 112 V 118 M42 80 H 48 M112 80 H 118", { opacity: 0.6 })}
+      {T("M58 118 L 50 134 M102 118 L 110 134")}
+      {T("M22 60 L 12 56 M20 80 H 8 M138 60 L 148 56 M140 80 H 152", { opacity: 0.45 })}
     </>
   ),
   livro: (

@@ -1,7 +1,7 @@
 ---
 titulo: Quando a mente não desliga: ansiedade e sono
 descricao: Por que a noite parece amplificar os pensamentos e como a escuta pode ajudar a entender o que a ansiedade tenta dizer.
-desenho: lanterna
+desenho: relogio
 ordem: 3
 ---
 É noite, tudo está quieto e, justamente agora, a cabeça começa a trabalhar: o que ficou por fazer, o que foi dito no dia, o que pode dar errado amanhã. Muita gente reconhece essa cena.

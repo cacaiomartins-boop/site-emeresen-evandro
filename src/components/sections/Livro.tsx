@@ -13,7 +13,7 @@ export default function Livro() {
       <Encaixe>
         <div className="container-site grid items-center gap-12 lg:grid-cols-[0.62fr_1.38fr] lg:gap-20">
           <div className="relative mx-auto w-fit" data-reveal="0.1">
-            <div className="absolute -inset-x-8 -top-6 -bottom-6 rounded-[999px_999px_28px_28px] bg-brisa/45" aria-hidden="true" />
+            <div className="absolute -inset-x-8 -top-6 -bottom-6 rounded-[28px] bg-brisa/45" aria-hidden="true" />
             <img
               src={livro.capa}
               width={livro.capaLargura}

@@ -2,8 +2,6 @@ import { useRef } from "react";
 import { clinic, sobre } from "../../data/clinic";
 import { useRevelar } from "../../motion/useRevelar";
 import Encaixe from "../Encaixe";
-import Roseira from "../art/Roseira";
-import Marca from "../art/Marca";
 
 export default function Sobre() {
   const raiz = useRef<HTMLElement>(null);
@@ -42,11 +40,23 @@ export default function Sobre() {
           </div>
 
           <div className="relative mx-auto w-full max-w-[390px]" data-reveal="0.15">
-            <div className="arco relative overflow-hidden bg-tinteiro px-9 pt-[clamp(56px,10svh,96px)] pb-[clamp(20px,4svh,40px)] text-center text-creme">
-              <Marca className="mx-auto h-16 w-16 text-bruma" />
-              <ul className="m-0 mt-[clamp(14px,2.6svh,32px)] list-none p-0">
+            <div className="janela relative overflow-hidden bg-gradient-to-b from-anil to-tinteiro px-6 pt-6 pb-[clamp(20px,3svh,32px)] text-center text-creme">
+              <svg className="pointer-events-none absolute inset-0 h-full w-full text-white" viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" stroke="currentColor" aria-hidden="true">
+                <rect x="3" y="2.5" width="94" height="95" rx="5" strokeWidth="1.2" opacity="0.28" vectorEffect="non-scaling-stroke" />
+                <path d="M50 2.5 V 97.5 M3 36 H 97" strokeWidth="1" opacity="0.13" vectorEffect="non-scaling-stroke" />
+                <path d="M3 2.5 C 10 14 12 26 9 38 M97 2.5 C 90 14 88 26 91 38" strokeWidth="1" opacity="0.2" vectorEffect="non-scaling-stroke" />
+              </svg>
+              <img
+                src="/img/emersen-sobre.webp"
+                width={720}
+                height={720}
+                alt="Emersen sorrindo, segurando um biscoito em formato de coração"
+                loading="lazy"
+                className="relative mx-auto aspect-square w-full rounded-[18px] object-cover shadow-[0_18px_30px_-18px_rgba(0,0,0,.6)] ring-1 ring-white/30"
+              />
+              <ul className="m-0 mt-[clamp(10px,2svh,20px)] list-none p-0">
                 {sobre.pilares.map((p, i) => (
-                  <li key={p} className={`py-[clamp(8px,1.6svh,16px)] font-serif text-[25px] leading-[1.2] italic ${i ? "border-t border-white/15" : ""}`}>
+                  <li key={p} className={`py-[clamp(6px,1.2svh,12px)] font-serif text-[23px] leading-[1.2] italic ${i ? "border-t border-white/15" : ""}`}>
                     {p}
                   </li>
                 ))}
@@ -55,12 +65,11 @@ export default function Sobre() {
                 href={clinic.doctoralia}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-6 inline-block text-[14px] font-semibold text-bruma underline underline-offset-4 hover:text-creme"
+                className="mt-4 inline-block text-[14px] font-semibold text-bruma underline underline-offset-4 hover:text-creme"
               >
                 Ver meu perfil no Doctoralia
               </a>
             </div>
-            <Roseira a={[110, 300]} c={[30, 200]} b={[130, 60]} folhas={6} rosas={2} botoes={1} tam={22} className="pointer-events-none absolute -right-14 -bottom-10 w-36 text-nevoa" />
           </div>
         </div>
 

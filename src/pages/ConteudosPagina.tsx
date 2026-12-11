@@ -29,7 +29,7 @@ export default function ConteudosPagina() {
       <section className="bg-papel py-14" aria-label="Instagram">
         <div className="container-site">
           <div className="cartao grid items-center gap-6 p-8 text-center sm:grid-cols-[auto_1fr_auto] sm:text-left">
-            <Desenho nome="lanterna" animar={false} className="mx-auto h-24 w-32 text-anil" />
+            <Desenho nome="janela" animar={false} className="mx-auto h-24 w-32 text-anil" />
             <p className="m-0 max-w-[34rem] text-suave">Mais reflexões e novidades no Instagram.</p>
             <a className="botao botao-linha" href={clinic.instagram} target="_blank" rel="noopener noreferrer">
               <IconeInsta /> {clinic.instagramArroba}
