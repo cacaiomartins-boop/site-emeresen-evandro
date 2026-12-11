@@ -1,5 +1,6 @@
 import Hero from "../components/sections/Hero";
 import Sobre from "../components/sections/Sobre";
+import Livro from "../components/sections/Livro";
 import Ferramenta from "../components/sections/Ferramenta";
 import Espelho from "../components/sections/Espelho";
 import Manifesto from "../components/sections/Manifesto";
@@ -16,6 +17,7 @@ export default function Home() {
     <>
       <Hero />
       <Sobre />
+      <Livro />
       <Ferramenta />
       <Espelho />
       <Manifesto />

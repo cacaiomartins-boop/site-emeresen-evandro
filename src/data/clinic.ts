@@ -88,6 +88,28 @@ export const sobre = {
   pilares: ["Escutar com atenção.", "Elaborar com calma.", "Seguir com mais autonomia."],
 };
 
+export const livro = {
+  chapeu: "Livro publicado",
+  titulo: ["A Clínica ", "das Neuroses"],
+  subtitulo: "um caso de neurose obsessiva",
+  texto: [
+    "Uma pesquisa bibliográfica, em especial nas obras de Freud, sobre os fatores que apontam para a neurose e sobre como a psicanálise compreende esses fenômenos hoje.",
+    "O livro olha para o sujeito contemporâneo, marcado pela pressa, pelo imediatismo e pelo individualismo, e para a importância do tratamento na clínica psicanalítica das neuroses.",
+  ],
+  dados: [
+    { rotulo: "Autor", valor: "Emersen E. Oliveira" },
+    { rotulo: "Editora", valor: "Dialética" },
+    { rotulo: "Ano", valor: "2024 · 72 páginas" },
+    { rotulo: "ISBN", valor: "978-65-270-2887-1" },
+  ],
+  link: "https://loja.editoradialetica.com/humanidades/a-clinica-das-neuroses-um-caso-de-neurose-obsessiva",
+  botao: "Ver na loja da editora",
+  capa: "/img/livro.webp",
+  capaLargura: 540,
+  capaAltura: 800,
+  capaAlt: "Capa do livro A Clínica das Neuroses: um caso de neurose obsessiva, de Emersen E. Oliveira",
+};
+
 export const ferramenta = {
   chapeu: "Primeira conversa",
   titulo: ["O que te trouxe ", "até aqui?"],
