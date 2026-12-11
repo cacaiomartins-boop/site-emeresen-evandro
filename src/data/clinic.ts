@@ -145,8 +145,8 @@ export const espelho = {
 };
 
 export const manifesto = {
-  texto: "Recria tua vida, sempre, sempre. Remove pedras e planta roseiras e faz doces. Recomeça.",
-  autor: "Cora Coralina",
+  texto: "Quando uma situação interior não é tornada consciente, ela acontece do lado de fora, como destino.",
+  autor: "Carl Gustav Jung",
 };
 
 export type DesenhoNome = "rosa" | "pedras" | "diva" | "porta" | "chave" | "ponte" | "lanterna" | "livro" | "espelho" | "passos" | "janela" | "relogio";
