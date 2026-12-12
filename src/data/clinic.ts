@@ -57,10 +57,10 @@ export const menu = [
 
 export const hero = {
   chapeu: "Psicólogo e psicanalista · Rio de Janeiro e online",
-  titulo1: "Dar palavra ao que pesa,",
-  titulo2: "para poder recomeçar.",
+  titulo1: "Dar lugar à palavra.",
+  titulo2: "Escutar o que insiste.",
   texto:
-    "Psicanálise clínica, presencial no Rio de Janeiro e por vídeo, para quem quer escutar o que se repete na vida, nas relações e no trabalho. Uma escuta atenta, no tempo de cada pessoa.",
+    "Há coisas que sentimos, mas ainda não conseguimos dizer. Psicanálise clínica, presencial no Rio de Janeiro e por vídeo, com escuta atenta e no tempo de cada pessoa.",
   botaoFerramenta: "Montar minha primeira mensagem",
   botaoWhats: "Conversar pelo WhatsApp",
   selo: "PSICANÁLISE • RIO DE JANEIRO E ONLINE •",
@@ -75,30 +75,32 @@ export const sobre = {
   chapeu: "Quem vai te escutar",
   titulo: ["Prazer, eu sou o ", "Emersen."],
   paragrafos: [
-    "Sou psicólogo e psicanalista, com mais de seis anos de atuação na clínica psicanalítica. Meu trabalho parte da escuta: um lugar onde você pode falar livremente, sem pressa e sem precisar chegar com tudo organizado, e onde as suas palavras ganham espaço.",
-    "Pela fala livre e por intervenções que ajudam você a se escutar, o que se repete na sua história vai ganhando sentido, e cada palavra pode abrir outros caminhos. Sem receita pronta e no tempo de cada pessoa.",
+    "Sou psicólogo e psicanalista. Minha prática clínica é orientada pela psicanálise, especialmente pela compreensão de que nem sempre sabemos as razões que nos levam a repetir determinadas escolhas, estabelecer certos vínculos ou experimentar conflitos que parecem não ter explicação.",
+    "Acredito na importância da palavra e da escuta como caminhos para que cada pessoa possa reconhecer aspectos de sua própria história, compreender aquilo que se repete e construir outras possibilidades para sua relação consigo mesma e com o mundo.",
+    "Não trabalho com respostas prontas ou fórmulas de felicidade. Cada sujeito tem uma história, um modo de sofrer e uma maneira singular de se posicionar diante da vida.",
   ],
   dados: [
     { rotulo: "Registro", valor: "CRP 05/75917", href: "https://cadastro.cfp.org.br/" },
     { rotulo: "Formação", valor: "Graduação em Psicologia (UVA) e especialização em Teoria Psicanalítica e Clínica (UVA)" },
     { rotulo: "Também formado em", valor: "Teologia, com especialização (FABAT), e Direito (UNESA)" },
-    { rotulo: "Atendimento", valor: "Online e presencial, sessões de 45 a 50 minutos" },
+    { rotulo: "Experiência", valor: "Mais de 6 anos de clínica, online e presencial" },
     { rotulo: "Currículo", valor: "Currículo Lattes", href: "http://lattes.cnpq.br/8463282505027039" },
   ],
   pilares: ["Escutar o que se diz.", "Elaborar no seu tempo.", "Escolher com mais autonomia."],
 };
 
 export const livro = {
-  chapeu: "Livro publicado",
+  chapeu: "Pesquisa e publicação",
   titulo: ["A Clínica ", "das Neuroses"],
   subtitulo: "um caso de neurose obsessiva",
   texto: [
+    "Além da clínica, estudo e escrevo sobre psicanálise. Este livro é parte desse percurso.",
     "Uma pesquisa bibliográfica, em especial nas obras de Freud, sobre os fatores que apontam para a neurose e sobre como a psicanálise compreende esses fenômenos hoje.",
     "O livro olha para o sujeito contemporâneo, marcado pela pressa, pelo imediatismo e pelo individualismo, e para a importância do tratamento na clínica psicanalítica das neuroses.",
   ],
   dados: [
     { rotulo: "Autor", valor: "Emersen E. Oliveira" },
-    { rotulo: "Editora", valor: "Dialética" },
+    { rotulo: "Editora", valor: "Dialética, São Paulo" },
     { rotulo: "Ano", valor: "2024 · 72 páginas" },
     { rotulo: "ISBN", valor: "978-65-270-2887-1" },
   ],
@@ -145,8 +147,9 @@ export const espelho = {
 };
 
 export const manifesto = {
-  texto: "Quando uma situação interior não é tornada consciente, ela acontece do lado de fora, como destino.",
-  autor: "Carl Gustav Jung",
+  texto: "Onde era Isso, há de ser Eu.",
+  autor: "Sigmund Freud",
+  referencia: "Novas conferências introdutórias à psicanálise (1933), Conferência XXXI",
 };
 
 export type DesenhoNome = "rosa" | "pedras" | "diva" | "porta" | "chave" | "ponte" | "lanterna" | "livro" | "espelho" | "passos" | "janela" | "relogio";
@@ -259,16 +262,26 @@ export const outrosTemas = ["Compulsão alimentar", "Ansiedade de separação", 
 export const abordagem = {
   chapeu: "Psicanálise",
   titulo: ["Falar para ", "poder se ouvir."],
-  texto:
-    "Na psicanálise, você fala livremente do que lhe ocorre, e eu escuto o que se repete e o que ainda não encontrou palavras. Cada pessoa traz as suas próprias palavras e os sentidos que dá a elas: não há receita nem conselho pronto, e sim um trabalho a dois, no seu ritmo, para reconhecer o que move o seu desejo e as suas escolhas.",
-  chamadaGanhos: "O que a análise pode abrir",
-  passos: [
-    { nome: "Equilíbrio nas decisões", texto: "Escolher com mais clareza o que se deseja.", desenho: "pedras" as DesenhoNome },
-    { nome: "Leveza no viver", texto: "Elaborar o que pesa e nem sempre é só seu.", desenho: "rosa" as DesenhoNome },
-    { nome: "Autonomia nas relações", texto: "Dizer sim e não com mais liberdade.", desenho: "chave" as DesenhoNome },
-    { nome: "Visão de futuro", texto: "Ver caminhos que antes pareciam fechados.", desenho: "janela" as DesenhoNome },
+  texto: [
+    "A psicanálise oferece um espaço de escuta no qual a palavra pode encontrar lugar. Ao falar, nem sempre dizemos apenas aquilo que sabemos ou pretendemos dizer. Muitas vezes, nossas palavras revelam conflitos, desejos e experiências que ainda não conseguimos compreender.",
+    "Na experiência analítica, aquilo que se repete pode começar a ser escutado de outra maneira. Não se trata de encontrar respostas prontas, mas de reconhecer a própria participação na história que se constrói e na maneira como cada um se relaciona com seus desejos, escolhas e vínculos.",
   ],
-  nota: "São horizontes possíveis, não promessas: cada processo é único e não há prazo nem resultado garantido.",
+};
+
+export const emergir = {
+  chapeu: "A experiência da análise",
+  titulo: ["O que a análise pode ", "fazer emergir."],
+  texto: [
+    "A análise pode fazer emergir questões, desejos, conflitos e experiências que nem sempre encontram lugar na consciência. Pela palavra e pela escuta, aquilo que antes parecia confuso ou sem sentido pode ganhar novas possibilidades de elaboração.",
+    "Não se trata de oferecer respostas prontas, mas de criar condições para que cada sujeito possa reconhecer aspectos de sua história e estabelecer uma relação diferente com aquilo que vive e repete.",
+  ],
+  passos: [
+    { nome: "Uma relação diferente com suas escolhas", texto: "Reconhecer o que se deseja ao escolher.", desenho: "pedras" as DesenhoNome },
+    { nome: "Elaboração do que pesa", texto: "Dar palavras ao que nem sempre é só seu.", desenho: "rosa" as DesenhoNome },
+    { nome: "Autonomia nas relações", texto: "Dizer sim e não com mais liberdade.", desenho: "chave" as DesenhoNome },
+    { nome: "Novas possibilidades", texto: "Olhar para caminhos que pareciam fechados.", desenho: "janela" as DesenhoNome },
+  ],
+  nota: "São possibilidades, não promessas: cada processo é singular e não há prazo nem resultado garantido.",
 };
 
 export const etapas = {
@@ -295,15 +308,21 @@ export const online = {
 };
 
 export const faq = [
-  { p: "O que é a psicanálise e como ela difere de outras terapias?", r: "É um trabalho de escuta em que você fala livremente, e vamos notando o que se repete na sua história: palavras, escolhas, tropeços. Não há exercícios nem receitas; o foco é compreender o que move as suas escolhas, no seu tempo." },
-  { p: "Como é a primeira sessão?", r: "É uma conversa para você contar o que o trouxe até aqui e conhecer como eu trabalho, sem pressão. Juntos avaliamos se a análise faz sentido para você naquele momento." },
-  { p: "A terapia online funciona?", r: "Para muitas pessoas, sim. Os encontros acontecem por vídeo, com sigilo e continuidade, e a maior parte das pessoas que atendo é de fora. Na primeira conversa avaliamos se esse formato serve para o seu caso." },
-  { p: "Com que frequência e por quanto tempo são as sessões?", r: "Cada sessão dura de 45 a 50 minutos. A frequência é combinada entre nós, de acordo com a sua necessidade e a sua rotina. Não há prazo definido: o fim também é combinado." },
-  { p: "Preciso estar muito mal para buscar análise?", r: "Não. Muita gente chega por inquietações que não têm nome: padrões que se repetem, dúvidas sobre o rumo, vontade de se conhecer. Você não precisa de um problema grave para ser escutado." },
-  { p: "O atendimento é sigiloso?", r: "Sim. O sigilo profissional segue o Código de Ética do Psicólogo." },
-  { p: "Quanto custa?", r: "Os valores e os horários disponíveis são informados pelo WhatsApp, de forma simples e sem compromisso." },
-  { p: "Como agendo e onde atende?", r: "Pelo WhatsApp. O atendimento é online ou presencial no Rio de Janeiro (Recreio e Barra da Tijuca), e combinamos o formato na conversa." },
+  { p: "O que é a psicanálise e como ela se diferencia de outras terapias?", r: "A psicanálise é uma prática clínica que busca compreender o sujeito para além daquilo que ele conscientemente sabe sobre si. Por meio da palavra e da escuta, procura reconhecer os conflitos, desejos e experiências inconscientes que participam de sua maneira de pensar, sentir, agir e estabelecer relações. Cada abordagem terapêutica possui sua própria orientação e método. Na psicanálise, a singularidade de cada sujeito e sua história ocupam um lugar central." },
+  { p: "Como é a primeira sessão?", r: "A primeira sessão é um momento para você falar sobre o que o trouxe até a análise, suas inquietações e aquilo que deseja compreender. Não é necessário chegar com tudo organizado ou saber exatamente o que dizer. É também uma oportunidade para conhecer minha maneira de trabalhar e conversarmos sobre a possibilidade de iniciar um processo analítico." },
+  { p: "A terapia online funciona?", r: "Sim. O atendimento online é uma modalidade possível de trabalho clínico, permitindo realizar as sessões por vídeo, com os cuidados necessários à privacidade e ao sigilo profissional. O mais importante é que você disponha de um ambiente reservado, conexão estável e condições para falar com tranquilidade. Na primeira conversa, podemos avaliar se essa modalidade é adequada às suas necessidades." },
+  { p: "Com que frequência e por quanto tempo são as sessões?", r: "Cada sessão tem duração aproximada de 45 a 50 minutos. A frequência dos encontros é definida a partir das particularidades de cada caso e dos acordos estabelecidos no processo analítico. Não existe um prazo universal para a análise: cada sujeito tem seu tempo, sua história e seu percurso." },
+  { p: "Preciso estar muito mal para buscar análise?", r: "Não. A análise não se destina apenas a quem está atravessando momentos de sofrimento intenso. Muitas pessoas procuram atendimento porque percebem conflitos que se repetem, dificuldades nos relacionamentos, dúvidas sobre suas escolhas ou questões que ainda não conseguiram compreender. Às vezes, a busca começa simplesmente pelo desejo de entender melhor a própria história." },
+  { p: "O atendimento é sigiloso?", r: "Sim. O sigilo profissional é um princípio fundamental do exercício da Psicologia e da prática clínica. As informações compartilhadas durante os atendimentos são protegidas pelo Código de Ética Profissional do Psicólogo, respeitadas as disposições éticas e legais aplicáveis." },
+  { p: "Quanto custa uma sessão?", r: "Os valores das sessões são informados diretamente pelo WhatsApp ou pela plataforma Doctoralia. Você pode entrar em contato para conhecer os valores, esclarecer suas dúvidas e consultar os horários disponíveis, sem compromisso." },
+  { p: "Como agendo e onde são realizados os atendimentos?", r: "O agendamento é feito diretamente pelo WhatsApp ou pela plataforma Doctoralia. Os atendimentos podem ser realizados online, por vídeo, ou presencialmente no Rio de Janeiro, nas regiões do Recreio dos Bandeirantes e da Barra da Tijuca. Após o primeiro contato, conversamos sobre a modalidade, os horários e os demais detalhes do atendimento." },
 ];
+
+export const faqFim = {
+  titulo: "Ainda tem alguma dúvida?",
+  texto: "Entre em contato. Será um prazer conversar com você e esclarecer o que for necessário para dar esse primeiro passo.",
+  botao: "Conversar pelo WhatsApp",
+};
 
 export const contato = {
   chapeu: "Primeiro passo",
@@ -324,7 +343,7 @@ export const conteudos = {
 export const paginaAbordagem = {
   titulo: "Psicanálise clínica no Rio de Janeiro e online",
   descricao: "Como funciona a psicanálise clínica com o psicólogo e psicanalista Emersen Evandro de Oliveira, presencial no Rio de Janeiro e online.",
-  intro: "A psicanálise é um processo de escuta e elaboração, não uma fórmula rápida. Meu papel é caminhar ao seu lado, no seu ritmo.",
+  intro: "A psicanálise não oferece respostas prontas, mas um espaço de escuta, onde cada sujeito pode se confrontar com a própria história e reconhecer o que se repete.",
   blocos: [
     { titulo: "Como trabalho", texto: "Parto da escuta. Você fala livremente do que lhe ocorre, a chamada associação livre, e eu escuto o que se repete e o que ainda não encontrou palavras. As intervenções ajudam você a se escutar e a reconhecer os sentidos que dá ao que vive, sem receita pronta." },
     { titulo: "Formato", texto: "As sessões duram de 45 a 50 minutos e acontecem online, por vídeo, ou presencialmente no Rio de Janeiro. Frequência e horários são definidos em conjunto, e não há promessa de resultado, nem prazo para terminar." },

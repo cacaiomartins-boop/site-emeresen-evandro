@@ -11,7 +11,7 @@ export default function Livro() {
   return (
     <section ref={raiz} id="livro" className="secao fit-section overflow-hidden bg-papel">
       <Encaixe>
-        <div className="container-site grid items-center gap-12 lg:grid-cols-[0.62fr_1.38fr] lg:gap-20">
+        <div className="container-site grid items-center gap-12 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
           <div className="relative mx-auto w-fit" data-reveal="0.1">
             <div className="absolute -inset-x-8 -top-6 -bottom-6 rounded-[28px] bg-brisa/45" aria-hidden="true" />
             <img
@@ -21,7 +21,7 @@ export default function Livro() {
               alt={livro.capaAlt}
               loading="lazy"
               decoding="async"
-              className="relative block h-[clamp(250px,50svh,430px)] w-auto rounded-[6px] shadow-[0_22px_44px_-18px_rgba(21,32,64,0.55)]"
+              className="relative block h-[clamp(280px,60svh,500px)] w-auto rounded-[6px] shadow-[0_22px_44px_-18px_rgba(21,32,64,0.55)]"
             />
             <Roseira a={[110, 300]} c={[30, 200]} b={[130, 60]} folhas={6} rosas={2} botoes={1} tam={22} className="pointer-events-none absolute -right-16 -bottom-10 hidden w-32 text-nevoa sm:block" />
           </div>

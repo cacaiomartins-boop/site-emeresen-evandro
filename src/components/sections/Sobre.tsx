@@ -9,7 +9,7 @@ export default function Sobre() {
   return (
     <section ref={raiz} id="sobre" className="secao fit-section overflow-hidden bg-creme">
       <Encaixe>
-        <div className="container-site grid items-center gap-14 lg:grid-cols-[1.35fr_0.65fr] lg:gap-16">
+        <div className="container-site grid items-center gap-14 lg:grid-cols-[1.45fr_0.55fr] lg:gap-14">
           <div>
             <p className="chapeu m-0" data-reveal="">{sobre.chapeu}</p>
             <h2 className="titulo mt-4 mb-[clamp(14px,2.4svh,28px)]" data-titulo="">
@@ -17,11 +17,11 @@ export default function Sobre() {
               <em>{sobre.titulo[1]}</em>
             </h2>
             {sobre.paragrafos.map((p, i) => (
-              <p key={i} className="mt-0 mb-[clamp(8px,1.5svh,16px)] max-w-[44rem] text-suave" data-reveal={i * 0.08}>
+              <p key={i} className="mt-0 mb-[clamp(8px,1.5svh,16px)] max-w-[50rem] text-suave" data-reveal={i * 0.08}>
                 {p}
               </p>
             ))}
-            <dl className="mt-[clamp(14px,2.6svh,32px)] mb-0 grid gap-x-10 sm:grid-cols-2">
+            <dl className="mt-[clamp(14px,2.6svh,32px)] mb-0 grid gap-x-10 sm:grid-cols-2 lg:gap-x-6 lg:grid-cols-3">
               {sobre.dados.map((d, i) => (
                 <div key={d.rotulo} className="border-t border-linha py-[clamp(8px,1.6svh,16px)]" data-reveal={i * 0.08}>
                   <dt className="text-[11px] font-semibold tracking-[0.24em] text-oliva uppercase">{d.rotulo}</dt>

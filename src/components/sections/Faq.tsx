@@ -1,18 +1,19 @@
 import { useRef, useState } from "react";
-import { faq } from "../../data/clinic";
+import { faq, faqFim, mensagens } from "../../data/clinic";
+import { BotaoWhats } from "../Botoes";
 import { useRevelar } from "../../motion/useRevelar";
 import { ScrollTrigger } from "../../motion/gsap";
 import Encaixe from "../Encaixe";
 
 export default function Faq() {
   const raiz = useRef<HTMLElement>(null);
-  const [aberta, setAberta] = useState<number | null>(0);
+  const [aberta, setAberta] = useState<number | null>(null);
   useRevelar(raiz);
   const metade = Math.ceil(faq.length / 2);
 
   return (
     <section ref={raiz} id="duvidas" className="secao fit-section overflow-hidden bg-papel">
-      <Encaixe>
+      <Encaixe fixo>
         <div className="container-site">
           <div className="text-center">
             <p className="chapeu m-0" data-reveal="">Dúvidas</p>
@@ -57,6 +58,11 @@ export default function Faq() {
                 })}
               </div>
             ))}
+          </div>
+          <div className="mt-[clamp(14px,3svh,32px)] text-center" data-reveal="">
+            <p className="m-0 font-serif text-[28px] text-tinteiro italic">{faqFim.titulo}</p>
+            <p className="mx-auto mt-2 mb-4 max-w-[34rem] text-suave">{faqFim.texto}</p>
+            <BotaoWhats mensagem={mensagens.geral} rotulo={faqFim.botao} nomeEvento="whatsapp_faq" />
           </div>
         </div>
       </Encaixe>
